@@ -2,10 +2,9 @@
 declare(strict_types=1);
 
 // Solo para desarrollo local en Laragon. No publiques credenciales root en producción.
-$host = '127.0.0.1';
-$database = 'inventario';
-$username = 'root';
-$password = '';
+$database = 'postgres';
+$username = 'postgres';
+$password = 'Contraseña123';
 
 try {
     $pdo = new PDO(
